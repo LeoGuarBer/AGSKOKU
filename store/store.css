@@ -1,0 +1,199 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #fff;
+    color: #111;
+}
+
+/* HEADER */
+
+.store-header {
+    padding: 80px 20px 40px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+.store-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 40px;
+    letter-spacing: 5px;
+    margin: 0;
+}
+
+.store-header p {
+    margin-top: 10px;
+    color: #777;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+/* STORE GRID */
+
+.store {
+    padding: 80px 20px;
+}
+
+.store-grid {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+/* PRODUCT */
+
+.product-card {
+    cursor: pointer;
+}
+
+.product-image {
+    width: 100%;
+    height: 320px;
+
+    background: #eee;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #999;
+    letter-spacing: 2px;
+
+    border-radius: 6px;
+
+    transition: all 0.3s ease;
+}
+
+.product-card:hover .product-image {
+    transform: translateY(-6px);
+    background: #ddd;
+}
+
+.product-card h3 {
+    margin-top: 15px;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.product-card p {
+    font-size: 13px;
+    color: #666;
+}
+
+/* STORE INTRO */
+
+#store-intro {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 9999;
+    overflow: hidden;
+
+    background: transparent;
+    transition: opacity 0.8s ease;
+}
+
+/* SLICES */
+
+.store-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    z-index: 1;
+}
+
+.slice {
+    width: 16.67%;
+    height: 100%;
+
+    background: black;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.4);
+    ;
+
+    transition: transform 0.8s ease;
+    will-change: transform;
+    z-index: 2;
+}
+
+/* direcciones */
+
+.slice.left {
+    transform: translateX(0);
+}
+
+.slice.right {
+    transform: translateX(0);
+}
+
+/* animación */
+
+.slice.left.out {
+    transform: translateX(-100%);
+}
+
+.slice.right.out {
+    transform: translateX(100%);
+}
+
+/* TEXTO */
+
+.store-intro-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 2;
+}
+
+.intro-line {
+    color: white;
+    font-size: 40px;
+    letter-spacing: 6px;
+    opacity: 0;
+    margin: 10px 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.title{
+position:relative;
+display:inline-block;
+margin-bottom:30px;
+}
+
+.title::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-10px;
+
+width:0%;
+height:2px;
+
+background:white;
+
+transition:width 0.6s ease;
+}
+
+.title.active::after{
+width:100%;
+}
+
+/* FOOTER */
+
+.store-footer {
+    margin-top: 80px;
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #eee;
+    font-size: 13px;
+    color: #777;
+}
